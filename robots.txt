@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wedding-business-card-order.vercel.app/sitemap.xml
